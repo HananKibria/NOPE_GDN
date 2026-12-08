@@ -1,6 +1,5 @@
 # NoPE-GDN: Gated Delta Networks for Causal, Streamable Video Understanding
 
-Official code for the TCSVT paper *"Gated Delta Networks for Causal, Streamable Video Understanding"* (Kibria & Bibi).
 
 NoPE-GDN is a fully causal, streamable video encoder: a position-encoding-free
 spatial encoder (spatial-only attention) plus a temporal processor built from
