@@ -129,10 +129,4 @@ tests/                     # core unit tests
 scripts/                   # train_ssv2 / train_diving48 / train_kinetics400
 ```
 
-## Citation
 
-```
-Kibria, H. & Bibi, I. "Gated Delta Networks for Causal, Streamable Video
-Understanding." IEEE Transactions on Circuits and Systems for Video
-Technology (TCSVT), submitted.
-```
